@@ -1,12 +1,10 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-git fetch upstream
-if errorlevel 1 goto err
-git switch main || goto err
-git merge --ff-only upstream/main || goto err
-git push origin main || goto err
 git switch ye17 || goto err
+git fetch upstream || goto err
+git fetch upstream main:main || goto err
+git push origin main || goto err
 git rebase main || goto conflict
 git push --force-with-lease origin ye17 || goto err
 echo.
