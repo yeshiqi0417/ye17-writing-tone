@@ -6,12 +6,10 @@
 
 为叶十七的中文和英文成稿提供一套可执行的写作规范：自然、易读、通顺、清楚，同时守住事实边界。适用于文章、口播、演讲稿、PPT 文案、网站与产品介绍、个人简介、公众号和社交帖子。规则有明确倾向，但不会要求所有内容套用同一种结构。
 
-本仓库是 [oil-oil/oil-tone](https://github.com/oil-oil/oil-tone)（作者 oil-oil，MIT License）的 fork 品牌版：沿用上游的文风规则和检查脚本，改为叶十七（ye17）的触发名、身份说明、安装方式与维护说明。
+本仓库是叶十七（ye17）自用并维护的文风规范 Skill：把文风规则与检查脚本整理成 `ye17-writing-tone` 的触发名、身份说明、安装方式与维护说明。
 
-- 上游项目：<https://github.com/oil-oil/oil-tone>
-- 上游作者：oil-oil
-- 许可证：MIT，见 `LICENSE`（原样保留）
-- 本仓库改动：见 `NOTICE.md`
+- 许可证：MIT，见 `LICENSE`
+- 改动记录：见 `NOTICE.md`
 
 ## 修改效果
 
@@ -131,7 +129,7 @@ git push --force-with-lease origin ye17
 
 如果你发现一类稳定出现的 AI 文案问题，可以提交 Issue 或 PR。请同时提供：原句、问题在哪里、更自然准确的改法，以及这条规则适用和不适用的情况。
 
-## 致谢与许可
+## 许可
 
-- 上游项目：[oil-oil/oil-tone](https://github.com/oil-oil/oil-tone)（作者 oil-oil）
-- 原 `LICENSE` 原样保留；文风规则与检查脚本沿用上游，品牌化改造与新增文档归叶十七（ye17）所有，详见 `NOTICE.md`。
+- 许可证：MIT，全文见 `LICENSE`。
+- 品牌化改造与新增文档归叶十七（ye17）所有，详见 `NOTICE.md`。
